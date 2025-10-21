@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="6.3499994mm"
+   height="6.3499994mm"
+   viewBox="0 0 6.3499995 6.3499995"
+   version="1.1"
+   id="svg1514"
+   sodipodi:docname="tool-select-lasso-polygon-symbolic.svg"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   inkscape:export-filename="tool-select-lasso-polygon-symbolic2.svg"
+   inkscape:export-xdpi="96.729469"
+   inkscape:export-ydpi="96.729469"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1516"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="false"
+     inkscape:zoom="17.458334"
+     inkscape:cx="24.085918"
+     inkscape:cy="23.999999"
+     inkscape:window-width="1920"
+     inkscape:window-height="1008"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1511" />
+  <g
+     inkscape:label="Capa 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-3.175,-3.175)">
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#bebebe;stroke-width:0.4;stroke-linecap:butt;stroke-dasharray:0.8, 0.4;stroke-dashoffset:0.32;stroke-opacity:1"
+       d="M 8.1861756,3.990624 7.2525028,6.1779654 8.7287291,6.4927183 7.1267504,7.546083 7.3255398,8.7848014 5.5233199,7.7002772 3.8416008,8.1244501 4.6654711,6.52082 3.8901809,4.9492095 5.6911029,5.4121984 Z"
+       id="path4689"
+       sodipodi:nodetypes="ccccccccccc" />
+  </g>
+</svg>
