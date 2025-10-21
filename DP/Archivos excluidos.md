@@ -4,7 +4,7 @@
 
 ## Descripción
 
-Debido a la naturaleza de código abierto de este proyecto o a como se convocatoria esta evaluación, hay partes y documentos del entregable que no se pueden aplicar. En este documento se cubren los archivos que han sido excluidos que normalmente se esperarían de esta entrega seguido de su justificación.
+Debido a la naturaleza de código abierto de este proyecto o a cómo se desarrolla la convocatoria, hay partes y documentos del entregable que no se pueden aplicar. En este documento se cubren los archivos que han sido excluidos que normalmente se esperarían de esta entrega seguido de su justificación.
 
 ## Archivos excluidos
 
