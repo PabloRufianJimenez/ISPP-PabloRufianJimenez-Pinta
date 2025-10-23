@@ -3,14 +3,12 @@
 ### Entregable: Sprint 1
 
 ## Descripción 
-En este documento, se redactarán las instrucciones de como probar las funcionalidades implementadas. Además, se incluirán los enlaces a cada _pull request_.
+En este documento, se redactarán las instrucciones de como probar las funcionalidades implementadas. Además, se incluirán los enlaces a la  _pull request_ respectiva a cada sprint en el repositorio original.
 
-## Instalación
-A fecha de la escritura de documento, las nuevas funcionalidades todavía no han sido publicadas en una release. Por tanto, habrá que clonar el repositorio para probar el software.
+## Instalación<!--A fecha de la escritura de documento, las nuevas funcionalidades todavía no han sido publicadas en una release. Por tanto, habrá que clonar el repositorio para probar el software.
 
 Preferiblemente clone nuestro fork en vez del repositorio oficial.
-https://github.com/PabloRufianJimenez/Pinta
-
+https://github.com/PabloRufianJimenez/Pinta.-->
 Siga las instrucciones del **readme.md** para compilar y ejecutar el programa en su respectivo sistema operativo.
 
 ## Sprint 1

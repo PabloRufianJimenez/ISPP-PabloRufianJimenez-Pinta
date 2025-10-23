@@ -3,14 +3,12 @@
 ### Entregable: Sprint 3
 
 ## Descripción 
-En este documento, se redactarán las instrucciones de como probar las funcionalidades implementadas.
+En este documento, se redactarán las instrucciones de como probar las funcionalidades implementadas. Además, se incluirán los enlaces a la  _pull request_ respectiva a cada sprint en el repositorio original.
 
-## Instalación
-A fecha de la escritura de documento, las nuevas funcionalidades todavía no han sido publicadas en una release. Por tanto, habrá que clonar el repositorio para probar el software.
+## Instalación<!--A fecha de la escritura de documento, las nuevas funcionalidades todavía no han sido publicadas en una release. Por tanto, habrá que clonar el repositorio para probar el software.
 
 Preferiblemente clone nuestro fork en vez del repositorio oficial.
-https://github.com/PabloRufianJimenez/Pinta
-
+https://github.com/PabloRufianJimenez/Pinta.-->
 Siga las instrucciones del **readme.md** para compilar y ejecutar el programa en su respectivo sistema operativo.
 
 ## Sprint 1
@@ -36,7 +34,7 @@ También aparecerán dos puntos de control. Si ahora hace clic sobre uno de ello
 
 https://github.com/PintaProject/Pinta/pull/1803
 
-A fecha de la escritura de documento, los cambios del sprint 3 todavía no han sido integrados a la rama *main* del repositorio oficial, debido a indisponiblilidad temporal de los mantenedores, factores fuera de nuestro control. Así que para poder probar los cambios tendrá que cambiar a la rama `preview-selection` de nuestro fork con git.
+Si está revisando el código clonado de nuestro repositorio fork, cambie a la rama `preview-selection`. Si está usando el zip de la release, los cambios del Sprint 3 estarán ya incluidos.
 
 Seleccione la herramienta de selección rectángulo con este icono: ![](/imagenes/tool-select-rectangle-symbolic.svg). Haga clic izquierdo y arrastre para hacer una selección. 
 
