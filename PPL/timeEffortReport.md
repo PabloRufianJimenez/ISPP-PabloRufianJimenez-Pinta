@@ -21,7 +21,7 @@ En este entregable se emplearon **19 horas**.
 
 En este entregable se emplearon **16 horas**
 
-## Sprint 3
+## PPL
 
 En este entregable se emplearon **50 horas**. Son **162 horas** en total.
 
